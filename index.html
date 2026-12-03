@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Chez COBA – Fruits de mer à Dakar</title>
+    <meta
+      name="description"
+      content="Brochettes, poissons grillés et coquillages frais à Dakar. Réservez votre table chez COBA."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigation principale">
+        <a class="brand" href="#accueil">Chez <span>COBA</span></a>
+
+        <button
+          id="menu-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenu">
+      <section id="accueil" class="hero">
+        <img class="hero-image" src="assets/hero.jpg" alt="Plateau de fruits de mer grillés" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Restaurant Chez COBA · Dakar</p>
+          <h1>Les meilleurs fruits de mer<br />de Dakar</h1>
+          <p class="hero-subtitle">Fraîcheur, saveurs marines et convivialité</p>
+          <a class="button button-accent" href="#menu">Découvrir notre menu</a>
+        </div>
+      </section>
+
+      <section id="menu" class="section">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="kicker">Notre carte</p>
+            <h2>Le Menu</h2>
+            <span class="underline"></span>
+          </header>
+
+          <div class="menu-controls reveal">
+            <label class="search">
+              <span class="sr-only">Rechercher un plat</span>
+              <input id="search" type="search" placeholder="Rechercher un plat…" maxlength="60" />
+            </label>
+            <div id="filters" class="filters" role="group" aria-label="Filtrer par catégorie"></div>
+          </div>
+
+          <div id="dishes" class="cards"></div>
+          <p id="empty" class="empty" hidden>Aucun plat ne correspond à votre recherche.</p>
+        </div>
+      </section>
+
+      <section id="apropos" class="section section-ocean">
+        <div class="container about">
+          <img
+            class="reveal about-image"
+            src="assets/terrace.jpg"
+            alt="Terrasse du restaurant face à l'océan"
+            loading="lazy"
+          />
+          <div class="reveal">
+            <p class="kicker">À propos</p>
+            <h2>La mer, dans votre assiette</h2>
+            <p>
+              Chez COBA, chaque matin commence au port. Nous sélectionnons le meilleur de la pêche
+              du jour pour vous servir des brochettes, poissons grillés et coquillages d'une
+              fraîcheur incomparable, dans une ambiance chaleureuse face à l'océan.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="galerie" class="section">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="kicker">Galerie</p>
+            <h2>Un avant-goût</h2>
+            <span class="underline"></span>
+          </header>
+
+          <div class="gallery">
+            <figure class="reveal"><img src="assets/fish.jpg" alt="Poisson grillé" loading="lazy" /></figure>
+            <figure class="reveal"><img src="assets/hero.jpg" alt="Fruits de mer" loading="lazy" /></figure>
+            <figure class="reveal"><img src="assets/shells.jpg" alt="Coquillages frais" loading="lazy" /></figure>
+            <figure class="reveal"><img src="assets/terrace.jpg" alt="Notre terrasse" loading="lazy" /></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" aria-labelledby="avis">
+        <div class="container">
+          <header class="section-heading reveal">
+            <p class="kicker">Témoignages</p>
+            <h2 id="avis">Ils nous ont adorés</h2>
+            <span class="underline"></span>
+          </header>
+
+          <div class="reviews">
+            <blockquote class="reveal">
+              <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+              <p>
+                « Les brochettes de crevettes sont incroyables, et le thiof grillé est le meilleur
+                de Dakar ! »
+              </p>
+              <footer>Aminata D.</footer>
+            </blockquote>
+            <blockquote class="reveal">
+              <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+              <p>
+                « Cadre magnifique, service souriant, huîtres d'une grande fraîcheur. Je reviendrai. »
+              </p>
+              <footer>Marc L.</footer>
+            </blockquote>
+            <blockquote class="reveal">
+              <div class="stars" aria-label="4 étoiles sur 5">★★★★<span class="dim">★</span></div>
+              <p>
+                « Parfait pour un dîner entre amis. Le jus de bissap maison est délicieux. »
+              </p>
+              <footer>Ousmane S.</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container contact">
+          <header class="section-heading reveal">
+            <p class="kicker">Contact</p>
+            <h2>Réservez votre table</h2>
+            <span class="underline"></span>
+          </header>
+
+          <div class="contact-grid">
+            <div class="reveal contact-info">
+              <ul>
+                <li><strong>Adresse :</strong> Corniche, Dakar, Sénégal</li>
+                <li><strong>Téléphone :</strong> <a href="tel:+221773757828">+221 77 375 78 28</a></li>
+                <li><strong>Email :</strong> gueyecoba@gmail.com</li>
+                <li><strong>Horaires :</strong> Lun – Dim : 12h00 – 00h00</li>
+              </ul>
+              <iframe
+                title="Localisation du Restaurant Chez COBA"
+                src="https://maps.google.com/maps?q=Dakar%20Corniche&z=13&output=embed"
+                loading="lazy"
+              ></iframe>
+            </div>
+
+            <form id="booking-form" class="reveal booking-form">
+              <div class="field">
+                <label for="name">Nom complet</label>
+                <input id="name" name="name" type="text" required maxlength="100" />
+              </div>
+              <div class="field">
+                <label for="phone">Téléphone</label>
+                <input id="phone" name="phone" type="tel" required maxlength="20" />
+              </div>
+              <div class="field">
+                <label for="date">Date et heure</label>
+                <input id="date" name="date" type="datetime-local" required />
+              </div>
+              <div class="field">
+                <label for="guests">Nombre de personnes</label>
+                <input id="guests" name="guests" type="number" value="2" min="1" max="30" required />
+              </div>
+              <div class="field">
+                <label for="message">Message (optionnel)</label>
+                <textarea id="message" name="message" rows="3" maxlength="500"></textarea>
+              </div>
+              <button class="button button-primary" type="submit">Envoyer la réservation</button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="social">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+      </div>
+      <p>© <span id="year"></span> Restaurant Chez COBA. Tous droits réservés.</p>
+    </footer>
+
+    <button id="to-top" class="to-top" type="button" aria-label="Retour en haut">↑</button>
+
+    <dialog id="dish-dialog" class="dish-dialog">
+      <button class="dialog-close" type="button" aria-label="Fermer">×</button>
+      <img id="dish-image" src="" alt="" />
+      <div class="dish-dialog-body">
+        <p id="dish-category" class="kicker"></p>
+        <h3 id="dish-title"></h3>
+        <p id="dish-description"></p>
+        <p id="dish-price" class="dish-price"></p>
+        <a class="button button-primary" href="#contact" id="dish-book">Réserver une table</a>
+      </div>
+    </dialog>
+  </body>
+</html>
